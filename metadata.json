@@ -1,0 +1,5 @@
+{
+  "name": "O Diário Global",
+  "description": "A static news website to display the latest news from around the world in various fields. Built with pure HTML and styled with Tailwind CSS.",
+  "requestFramePermissions": []
+}
